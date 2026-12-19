@@ -1,0 +1,21 @@
+.footer { position: relative; display: flex; align-items: center; justify-content: space-between; height: 470px; background: #fff; color: #000; overflow: hidden; }
+.dots { position: absolute; inset: 0; }
+.dots i { position: absolute; width: 5px; height: 5px; margin: -2.5px 0 0 -2.5px; border-radius: 50%; background: #666; }
+.brand { position: absolute; top: 184px; left: 85px; }
+.word { margin: 0; font-size: 100px; font-weight: 300; line-height: 1; letter-spacing: -0.02em; }
+.tagline { margin: 9px 0 0; font-size: 33px; line-height: 1.2; font-weight: 400; letter-spacing: -0.01em; }
+.links { position: relative; display: flex; flex-direction: column; align-items: center; width: 600px; margin: 0 11vw 0 auto; padding-top: 19px; font-size: 41.5px; font-weight: 400; letter-spacing: -0.015em; }
+.links a { display: inline-flex; align-items: center; gap: 8px; height: 95px; }
+.links a svg { transition: transform 0.2s; }
+.links a:hover svg { transform: translateX(6px); }
+.links a:hover { text-decoration: underline; text-underline-offset: 8px; text-decoration-thickness: 1px; }
+
+@media (max-width: 1100px) { .brand { left: 40px; top: 190px; } .word { font-size: 72px; } .tagline { font-size: 22px; } .links { width: 420px; font-size: 28px; margin-right: 40px; } .links a { height: 80px; } }
+@media (max-width: 760px) {
+  .footer { flex-direction: column; align-items: flex-start; justify-content: flex-start; height: auto; padding: 56px 24px; gap: 40px; }
+  .brand { position: static; }
+  .word { font-size: 56px; }
+  .tagline { font-size: 18px; }
+  .links { align-items: flex-start; width: auto; margin: 0; padding: 0; font-size: 24px; }
+  .links a { height: 56px; }
+}
