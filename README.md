@@ -2,11 +2,11 @@
 
 **The battle of innovation begins here.**
 
-A platform for discovering and joining hackathons — built with a React frontend and a Spring Boot + PostgreSQL backend, secured with JWT.
+> A platform for discovering and joining hackathons — built with a React frontend and a Spring Boot + PostgreSQL backend, secured with JWT.
 
-> If you could make it better — go ahead.
 
-📦 **Repo:** _add link_
+
+📦 **Repo:** [https://github.com/nithish-bhuvan13/HackHub]
 
 > Not deployed yet — see screenshots below for a walkthrough of the app.
 
