@@ -6,18 +6,31 @@ A platform for discovering and joining hackathons — built with a React fronten
 
 > If you could make it better — go ahead.
 
-🔗 **Live demo:** _coming soon (Netlify)_
 📦 **Repo:** _add link_
+
+> Not deployed yet — see screenshots below for a walkthrough of the app.
 
 ---
 
 ## Screenshots
 
-| Register / Login | Security Config |
+| Home / Hero | Login |
 |---|---|
-| ![auth page](./screenshots/auth.png) | ![security config](./screenshots/security-config.png) |
+| ![homepage hero](./screenshots/homepage-hero%20video.png) | ![login page](./screenshots/login%20page.png) |
 
-_(Includes JWT filter and Spring Security config — see screenshots folder.)_
+| Explore Hackathons | View Hackathon |
+|---|---|
+| ![explore page](./screenshots/explore%20page.png) | ![view hackathon page](./screenshots/view-hackathon%20page.png) |
+
+| View Hackathon (2) | Fallback Page |
+|---|---|
+| ![view hackathon page 2](./screenshots/view-hackathon%20page%202.png) | ![fallback page](./screenshots/Fallback%20page.png) |
+
+**Backend internals**
+
+| Spring Security Config | JWT Auth Filter |
+|---|---|
+| ![security config](./screenshots/SecurityConfig.png) | ![jwt auth filter](./screenshots/jwtAuthFilter.png) |
 
 ---
 
